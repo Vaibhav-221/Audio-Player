@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <script src="script.js"></script>
+    <div class="main">
+        <div class="nav-bar">
+            <div class="left">
+                <img class="hamburger" src="hamburger.svg" alt="">
+                <img src="icon.svg" alt="home">
+                <p class="homeimg"><img src="home.svg" alt=""></p>
+                <input type="text" placeholder="What do you want to Play?">
+            </div>
+            <div class="right">
+                <div class="signup">
+                    <button>
+                        Sign Up
+                    </button>
+                </div>
+                <div class="login">
+                    <button>
+                        Log In
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="hero-sec">
+            <div class="hero-left">
+                <div class="top">
+                    <p>Your Library</p>
+                    <img src="plus.svg" alt="">
+                </div>
+
+                <div class="card">
+                    <ol>
+                        <li>
+                            <div class="info">
+                                <img src="music.avif" alt="" class="music-img">
+                                <div class="song-name">
+                                </div>
+                                <div class="play">
+                                    Play now
+                                </div>
+                                <i 
+                               id="lib-play" class="fa-solid fa-circle-play"></i>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+                <div class="bottom">
+                    <a href="https://www.spotify.com/in-en/legal/"><span class="botton">Legal</span></a>
+                    <a href="https://www.spotify.com/in-en/safetyandprivacy/"><span class="botton">Safety &amp; Privacy
+                            Center</span></a>
+                    <a href="https://www.spotify.com/in-en/legal/privacy-policy/"><span class="botton">Privacy
+                            Policy</span></a>
+                    <a href="https://www.spotify.com/in-en/legal/cookies-policy/"><span
+                            class="botton">Cookies</span></a>
+                    <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3"><span class="botton">About
+                            Ads</span></a>
+                    <a href="https://www.spotify.com/in-en/accessibility/"><span class="botton">Accessibility</span></a>
+                </div>
+                <button class="bottom-button"> <i class="fa-solid fa-globe"></i> English</button>
+
+            </div>
+            <div class="hero-right">
+                <div class="heading">
+                    Spotify Playlist
+                </div>
+                <div class="cards-right">
+                    <div class=" card-cont">
+                        <img src="hits.webp" alt="">
+                        <div class="card-heading">
+                            Happy Hits
+                        </div>
+                        <div class="card-disc">
+                            Hit to boost your mood and fulfill your happiness
+                        </div>
+                    </div>
+                    <div class=" card-cont">
+                        <img src="hits.webp" alt="">
+                        <div class="card-heading">
+                            Happy Hits
+                        </div>
+                        <div class="card-disc">
+                            Hit to boost your mood and fulfill your happiness
+                        </div>
+                    </div>
+                    <div class=" card-cont">
+                        <img src="hits.webp" alt="">
+                        <div class="card-heading">
+                            Happy Hits
+                        </div>
+                        <div class="card-disc">
+                            Hit to boost your mood and fulfill your happiness
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="bottom-bar">
+                    <div class="bottom-arrow">
+                        <div class="track-info">
+                            <span class="track-name"></span>
+                        </div>
+                        <div class="controls">
+                            <i id="previous" class="fa-solid fa-backward"></i>
+                            <i id="play" class="fa-solid fa-circle-play"></i>  <!-- removed src -->
+                            <i id="next" class="fa-solid fa-forward"></i>
+                        </div>
+                        <span class="time">00.00/00.00</span>
+                    </div>
+                    <div class="seek-bar"></div>
+                    <div class="circle"></div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
